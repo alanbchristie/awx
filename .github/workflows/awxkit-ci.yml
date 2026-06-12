@@ -10,6 +10,7 @@ on:
     paths:
       - 'awxkit/**'
       - '.github/workflows/awxkit-ci.yml'
+  workflow_dispatch:
 
 permissions:
   contents: read
